@@ -3,505 +3,325 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- SEO -->
-  <title>Résumé — Jon Corral | Copywriter &amp; Content Strategist</title>
-  <meta name="description" content="Senior copywriter with 18+ years of experience in brand voice, content strategy, and creative development for CPG, pharma, and veterinary brands.">
+  <title>Resume — Jon Corral | Copywriter Manager &amp; Creative Leader</title>
+  <meta name="description" content="Resume of Jon Corral — Copywriter Manager &amp; Digital Copy Lead with 18+ years of experience in brand voice, creative strategy, regulated healthcare, pet nutrition, and AI workflows.">
   <meta name="author" content="Jon Corral">
+  <link rel="canonical" href="https://joncorral.com/resume.html">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Résumé — Jon Corral | Copywriter &amp; Content Strategist">
-  <meta property="og:description" content="Senior copywriter with 18+ years of experience in brand voice, content strategy, and creative development.">
+  <meta property="og:title" content="Resume — Jon Corral | Copywriter Manager &amp; Creative Leader">
+  <meta property="og:description" content="Copywriter Manager &amp; Digital Copy Lead with 18+ years of experience in brand voice, creative strategy, regulated healthcare, pet nutrition, and AI workflows.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://joncorral.com/resume.html">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Résumé — Jon Corral">
-  <meta name="twitter:description" content="Senior copywriter with 18+ years of experience in brand voice, content strategy, and creative development.">
+  <meta name="twitter:title" content="Resume — Jon Corral">
+  <meta name="twitter:description" content="Copywriter Manager &amp; Digital Copy Lead with 18+ years of experience in brand voice, creative strategy, regulated healthcare, pet nutrition, and AI workflows.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-  <!-- Styles -->
-  <link rel="stylesheet" href="index.css">
-  <style>
-    /* ── Resume-specific styles ── */
-    .resume-page {
-      animation: fadeIn 0.5s ease-out;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(12px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    .resume-back {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.85rem;
-      color: rgba(26,26,26,0.5);
-      text-decoration: none;
-      padding: 2rem 0 1rem;
-      transition: color 0.2s ease;
-    }
-
-    .resume-back:hover {
-      color: var(--vermillion, #C84032);
-    }
-
-    .resume-back__arrow {
-      transition: transform 0.2s ease;
-    }
-
-    .resume-back:hover .resume-back__arrow {
-      transform: translateX(-3px);
-    }
-
-    .resume-header {
-      padding: 3rem 0 2rem;
-      border-bottom: 1px solid rgba(26,26,26,0.06);
-    }
-
-    .resume-header__name {
-      font-family: var(--font-serif, 'DM Serif Display', serif);
-      font-size: clamp(2rem, 5vw, 3rem);
-      color: var(--ink, #1A1A1A);
-      margin: 0 0 0.5rem;
-      line-height: 1.1;
-    }
-
-    .resume-header__title {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 1.1rem;
-      font-weight: 400;
-      color: rgba(26,26,26,0.6);
-      margin: 0 0 1.5rem;
-      letter-spacing: 0.02em;
-    }
-
-    .resume-header__profile {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.95rem;
-      line-height: 1.7;
-      color: rgba(26,26,26,0.75);
-      max-width: 600px;
-      margin: 0;
-    }
-
-    .resume-header__connect {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      margin-top: 1.5rem;
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.9rem;
-      color: var(--vermillion, #C84032);
-      text-decoration: none;
-      font-weight: 500;
-      transition: opacity 0.2s ease;
-    }
-
-    .resume-header__connect:hover {
-      opacity: 0.7;
-    }
-
-    .resume-header__connect svg {
-      width: 18px;
-      height: 18px;
-    }
-
-    /* ── Skills ── */
-    .resume-skills {
-      padding: 2.5rem 0;
-      border-bottom: 1px solid rgba(26,26,26,0.06);
-    }
-
-    .resume-section__label {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.7rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--vermillion, #C84032);
-      margin: 0 0 1.25rem;
-    }
-
-    .resume-skills__list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .resume-skills__tag {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.8rem;
-      padding: 0.4rem 0.85rem;
-      border: 1px solid rgba(26,26,26,0.1);
-      border-radius: 100px;
-      color: var(--ink, #1A1A1A);
-      background: rgba(26,26,26,0.02);
-      transition: all 0.2s ease;
-    }
-
-    .resume-skills__tag:hover {
-      border-color: var(--vermillion, #C84032);
-      color: var(--vermillion, #C84032);
-      background: rgba(200,64,50,0.04);
-    }
-
-    /* ── Experience Timeline ── */
-    .resume-experience {
-      padding: 2.5rem 0;
-      border-bottom: 1px solid rgba(26,26,26,0.06);
-    }
-
-    .resume-timeline {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-    }
-
-    .resume-role {
-      display: grid;
-      grid-template-columns: 160px 1fr;
-      gap: 2rem;
-      padding: 1.75rem 0;
-      border-bottom: 1px solid rgba(26,26,26,0.04);
-      position: relative;
-    }
-
-    .resume-role:last-child {
-      border-bottom: none;
-    }
-
-    .resume-role__period {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.8rem;
-      color: rgba(26,26,26,0.4);
-      padding-top: 0.15rem;
-      white-space: nowrap;
-    }
-
-    .resume-role__title {
-      font-family: var(--font-serif, 'DM Serif Display', serif);
-      font-size: 1.15rem;
-      color: var(--ink, #1A1A1A);
-      margin: 0 0 0.25rem;
-    }
-
-    .resume-role__company {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.85rem;
-      color: var(--vermillion, #C84032);
-      font-weight: 500;
-      margin: 0 0 0.75rem;
-    }
-
-    .resume-role__desc {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.88rem;
-      line-height: 1.7;
-      color: rgba(26,26,26,0.65);
-      margin: 0;
-    }
-
-    /* ── Education & Awards ── */
-    .resume-education {
-      padding: 2.5rem 0;
-      border-bottom: 1px solid rgba(26,26,26,0.06);
-    }
-
-    .resume-edu__degree {
-      font-family: var(--font-serif, 'DM Serif Display', serif);
-      font-size: 1.05rem;
-      color: var(--ink, #1A1A1A);
-      margin: 0 0 0.25rem;
-    }
-
-    .resume-edu__school {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.88rem;
-      color: rgba(26,26,26,0.6);
-      margin: 0;
-    }
-
-    .resume-awards {
-      padding: 2.5rem 0;
-    }
-
-    .resume-awards__list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .resume-award {
-      display: grid;
-      grid-template-columns: 160px 1fr;
-      gap: 2rem;
-      align-items: baseline;
-    }
-
-    .resume-award__year {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.8rem;
-      color: rgba(26,26,26,0.4);
-    }
-
-    .resume-award__title {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.9rem;
-      color: var(--ink, #1A1A1A);
-      margin: 0 0 0.15rem;
-    }
-
-    .resume-award__org {
-      font-family: var(--font-sans, 'Inter', sans-serif);
-      font-size: 0.8rem;
-      color: rgba(26,26,26,0.45);
-      margin: 0;
-    }
-
-    /* ── CTA ── */
-    .resume-cta {
-      padding: 4rem 0;
-      text-align: center;
-    }
-
-    .resume-cta__title {
-      font-family: var(--font-serif, 'DM Serif Display', serif);
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      color: var(--ink, #1A1A1A);
-      margin: 0 0 1rem;
-    }
-
-    .resume-cta__actions {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    /* ── Responsive ── */
-    @media (max-width: 640px) {
-      .resume-role {
-        grid-template-columns: 1fr;
-        gap: 0.25rem;
-      }
-
-      .resume-award {
-        grid-template-columns: 1fr;
-        gap: 0.25rem;
-      }
-
-      .resume-role__period,
-      .resume-award__year {
-        font-size: 0.75rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="resume-page">
+<body>
+  <!--
+    PRE-PUSH REVIEW NOTES (remove before final publish):
+    1. Overlapping LinkedIn date pair A: Digital Copy Lead, Hill's Pet Nutrition (Oct 2023 - Present) vs. Senior Copywriter, Red Fuse Communications (Oct 2015 - Mar 2024).
+    2. Overlapping LinkedIn date pair B: Copywriter, WholesaleMail.com (Feb 2007 - Oct 2008) vs. Senior Copywriter, Moore and Scarry Advertising (Jun 2006 - Oct 2008).
+    3. [TODO: add 2023-2026 Hill's metrics] for Copywriter Manager and Digital Copy Lead roles once ready to share publicly.
+  -->
 
-  <!-- Back link -->
-  <div class="container">
-    <a href="index.html" class="resume-back" id="back-to-portfolio">
-      <span class="resume-back__arrow" aria-hidden="true">←</span>
-      Back to portfolio
-    </a>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- ====================================================================
-       HEADER
-       ==================================================================== -->
-  <header class="resume-header">
-    <div class="container">
-      <h1 class="resume-header__name">Jon Corral</h1>
-      <p class="resume-header__title">Writer &amp; Content Strategist</p>
-      <p class="resume-header__profile">
-        Writer, product developer, and creative strategist with 18+ years of
-        experience building brand voice, content systems, and campaigns for
-        enterprise CPG, pharma, and veterinary brands.
-      </p>
-      <a href="https://www.linkedin.com/in/joncorral" target="_blank" rel="noopener noreferrer" class="resume-header__connect" id="resume-linkedin">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        Connect on LinkedIn
-      </a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Jon Corral</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#ai-systems">AI Systems</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="mailto:jon@joncorral.com">Contact</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <!-- ====================================================================
-       SKILLS
-       ==================================================================== -->
-  <section class="resume-skills">
-    <div class="container">
-      <p class="resume-section__label">Skillset</p>
-      <ul class="resume-skills__list">
-        <li class="resume-skills__tag">Social Media</li>
-        <li class="resume-skills__tag">Adobe Creative Suite</li>
-        <li class="resume-skills__tag">Salesforce Marketing</li>
-        <li class="resume-skills__tag">Figma</li>
-        <li class="resume-skills__tag">SEO</li>
-        <li class="resume-skills__tag">CRM</li>
-        <li class="resume-skills__tag">Prompt Engineering</li>
-        <li class="resume-skills__tag">Content Strategy</li>
-        <li class="resume-skills__tag">Brand Voice</li>
-        <li class="resume-skills__tag">AI Workflows</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ====================================================================
-       EXPERIENCE
-       ==================================================================== -->
-  <section class="resume-experience">
-    <div class="container">
-      <p class="resume-section__label">Experience</p>
-
-      <div class="resume-timeline">
-
-        <article class="resume-role">
-          <span class="resume-role__period">2015 – Present</span>
-          <div>
-            <h2 class="resume-role__title">Senior Copywriter</h2>
-            <p class="resume-role__company">WPP@CP (Hill's Pet Nutrition)</p>
-            <p class="resume-role__desc">
-              Developing a consistent brand voice for Hill's Pet Nutrition in an agile
-              environment. Creative strategies and content spanning customer service,
-              veterinary materials, shelter partners, social media, IMCs, pet care articles,
-              CRM, conferences, mode of action videos, product detailers, and more.
-            </p>
-          </div>
-        </article>
-
-        <article class="resume-role">
-          <span class="resume-role__period">2014 – 2015</span>
-          <div>
-            <h2 class="resume-role__title">Senior Copywriter</h2>
-            <p class="resume-role__company">Intouch Solutions</p>
-            <p class="resume-role__desc">
-              Collaborative new business development, resulting in over $30M increased
-              revenue. Strategized content for Bayer Consumer products.
-            </p>
-          </div>
-        </article>
-
-        <article class="resume-role">
-          <span class="resume-role__period">2011 – 2014</span>
-          <div>
-            <h2 class="resume-role__title">Senior Copywriter</h2>
-            <p class="resume-role__company">Grey Healthcare Group</p>
-            <p class="resume-role__desc">
-              Initial member of web content team for Bayer Consumer Products. Key content
-              developer for multiple products and new business pitches.
-            </p>
-          </div>
-        </article>
-
-        <article class="resume-role">
-          <span class="resume-role__period">2009 – 2011</span>
-          <div>
-            <h2 class="resume-role__title">Copywriter</h2>
-            <p class="resume-role__company">Osborn &amp; Barr Communications</p>
-            <p class="resume-role__desc">
-              Developed award-winning campaigns for print, direct mail, and radio.
-              Managed and streamlined agency social media accounts.
-            </p>
-          </div>
-        </article>
-
-        <article class="resume-role">
-          <span class="resume-role__period">2006 – 2009</span>
-          <div>
-            <h2 class="resume-role__title">Copywriter</h2>
-            <p class="resume-role__company">Moore &amp; Scarry Advertising</p>
-            <p class="resume-role__desc">
-              Led dynamic campaigns including print, direct mail, and radio.
-              Directed and edited several TV and radio campaigns.
-            </p>
-          </div>
-        </article>
-
+  <main id="main-content" class="container page-content">
+    <section class="resume-header" aria-labelledby="resume-name">
+      <div>
+        <h1 id="resume-name">Jon Corral</h1>
+        <p class="lead">Copywriter Manager &amp; Digital Copy Lead &middot; 18+ Years of Experience</p>
       </div>
-    </div>
-  </section>
+      <address class="contact-meta">
+        <span>Overland Park, KS</span>
+        <a href="mailto:jon@joncorral.com">jon@joncorral.com</a>
+        <a href="tel:+18163778518">816-377-8518</a>
+        <a href="https://www.linkedin.com/in/joncorral/" target="_blank" rel="noopener noreferrer">linkedin.com/in/joncorral</a>
+        <a href="https://joncorral.com">joncorral.com</a>
+      </address>
+    </section>
 
-  <!-- ====================================================================
-       EDUCATION
-       ==================================================================== -->
-  <section class="resume-education">
-    <div class="container">
-      <p class="resume-section__label">Education</p>
-      <h2 class="resume-edu__degree">Bachelor of Arts, Advertising</h2>
-      <p class="resume-edu__school">Michigan State University — 1999–2003</p>
-    </div>
-  </section>
+<section class="section" aria-labelledby="summary-heading">
+  <h2 id="summary-heading">Summary</h2>
+  <p>Senior creative and copywriting leader with <strong>18+ years of experience</strong> building brand voice, creative strategy, and integrated digital campaigns across pet nutrition, animal health, CPG, and consumer healthcare. Currently serving as Copywriter Manager at Hill&rsquo;s Pet Nutrition, partnering with agile cross-functional teams using Salesforce Marketing Cloud (SFMC), Adobe Experience Manager (AEM), and generative AI workflows. Combines editorial craft with strategic rigor to turn complex, regulated product stories into high-impact consumer and veterinary communications.</p>
+</section>
 
-  <!-- ====================================================================
-       AWARDS
-       ==================================================================== -->
-  <section class="resume-awards">
-    <div class="container">
-      <p class="resume-section__label">Awards</p>
-      <ul class="resume-awards__list">
+<section class="section" aria-labelledby="experience-heading">
+  <h2 id="experience-heading">Experience</h2>
 
-        <li class="resume-award">
-          <span class="resume-award__year">May 2016</span>
-          <div>
-            <p class="resume-award__title">Top 10 Viral Videos</p>
-            <p class="resume-award__org">Ad Age — VMLY&amp;R</p>
-          </div>
-        </li>
-
-        <li class="resume-award">
-          <span class="resume-award__year">Dec 2010</span>
-          <div>
-            <p class="resume-award__title">Best of NAMA, Direct Mail</p>
-            <p class="resume-award__org">NAMA — O&amp;B Communications</p>
-          </div>
-        </li>
-
-        <li class="resume-award">
-          <span class="resume-award__year">Dec 2010</span>
-          <div>
-            <p class="resume-award__title">1st Place Regional, Radio Single</p>
-            <p class="resume-award__org">NAMA — O&amp;B Communications</p>
-          </div>
-        </li>
-
-      </ul>
-    </div>
-  </section>
-
-  <!-- ====================================================================
-       CTA
-       ==================================================================== -->
-  <section class="resume-cta">
-    <div class="container">
-      <h2 class="resume-cta__title">Let's write something worth reading.</h2>
-      <div class="resume-cta__actions">
-        <a href="https://www.linkedin.com/in/joncorral" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="resume-cta-linkedin">Connect on LinkedIn</a>
-        <a href="index.html#work" class="btn btn--ghost" id="resume-cta-work">View my work</a>
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Copywriter Manager</h3>
+        <p class="company">Hill&rsquo;s Pet Nutrition &middot; Overland Park, KS (Hybrid)</p>
       </div>
+      <p class="dates">Apr 2026 &ndash; Present</p>
     </div>
-  </section>
+    <ul>
+      <li>Acted as the designated skeptic for new tech tools, cutting through vendor hype to implement solutions that actually made team lives easier.</li>
+      <!-- [TODO: add 2023-2026 Hill's metrics] -->
+    </ul>
+  </article>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__copy">© 2026 Jon Corral</p>
-      <p class="footer__note">Crafted with care — and a little AI.</p>
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Digital Copy Lead</h3>
+        <p class="company">Hill&rsquo;s Pet Nutrition &middot; United States</p>
+      </div>
+      <p class="dates">Oct 2023 &ndash; Present</p>
+    </div>
+    <ul>
+      <li>Developing AI tools and digital content for strategic creative solutions across <code>@hillsvet</code> Instagram, <code>@hillspet</code> Instagram/TikTok, Facebook, and Hill&rsquo;s Vet research and practice management resources.</li>
+      <li>Writes and oversees creative across DTC email/CRM sequences, product pages, and veterinary education while integrating AI workflows into research, drafting, and QA.</li>
+      <!-- [TODO: add 2023-2026 Hill's metrics] -->
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Senior Copywriter</h3>
+        <p class="company">Red Fuse Communications (WPP@CP) &middot; Kansas City Metropolitan Area</p>
+      </div>
+      <p class="dates">Oct 2015 &ndash; Mar 2024</p>
+    </div>
+    <ul>
+      <li>Led digital and print campaigns for Hill&rsquo;s Pet Nutrition and Tom&rsquo;s of Maine, supporting Salesforce Marketing Cloud (SFMC) and Adobe Experience Manager (AEM) workflows across CRM, veterinary materials, shelter partner content, IMCs, mode-of-action videos, and product detailers.</li>
+      <li>Produced social media creative for Hill&rsquo;s Pet Nutrition featured in <em>Ad Age</em> &ldquo;Top 10 Viral Videos&rdquo; for the week of Mother&rsquo;s Day (May 2016).</li>
+      <li>Collaborated on creative development of year-long media campaigns, digital cross-promotion, and conferences.</li>
+      <li>Drove measurable Hill&rsquo;s Pet Nutrition social media performance in Q2&ndash;Q3 2017: <strong>+17 pts Ad Recall</strong>, <strong>+29 pts Brand Awareness</strong>, and <strong>+14 pts Brand Favorability</strong>.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Senior Copywriter</h3>
+        <p class="company">Intouch Solutions &middot; Overland Park, KS</p>
+      </div>
+      <p class="dates">May 2014 &ndash; Sep 2015</p>
+    </div>
+    <ul>
+      <li>Collaborated in a team environment to acquire <strong>3 new clients</strong>, resulting in <strong>$30M+ in increased agency revenue</strong>.</li>
+      <li>Developed digital content strategy for Bayer Consumer Care products including Alka-Seltzer Plus, TruBiotics, and One A Day.</li>
+      <li>Created web copy based on UX best practices and SEO optimization (Galzin Landing Page, Gattex Site, PDEC Email).</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Interactive Copywriter</h3>
+        <p class="company">Grey Healthcare Group &middot; Kansas City, MO Area</p>
+      </div>
+      <p class="dates">Oct 2011 &ndash; May 2014</p>
+    </div>
+    <ul>
+      <li>Worked as part of a team to build and implement a dedicated digital department for the agency.</li>
+      <li>Managed creative campaigns and content for both traditional media and digital sales aids.</li>
+      <li>Created a cohesive mission statement for all Hill&rsquo;s Pet Nutrition brands.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Copywriter</h3>
+        <p class="company">Osborn &amp; Barr Communications &middot; Kansas City Metropolitan Area</p>
+      </div>
+      <p class="dates">Jan 2009 &ndash; Oct 2011</p>
+    </div>
+    <ul>
+      <li>Created award-winning integrated campaigns across print, direct mail, and radio, earning multiple NAMA honors.</li>
+      <li>Managed agency social media accounts.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Independent Product Developer</h3>
+        <p class="company">Corral Design</p>
+      </div>
+      <p class="dates">2009 &ndash; Present</p>
+    </div>
+    <ul>
+      <li>Creation, development, and prototyping of home products for licensing, including the Apri Can Opener.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Freelance Copywriter</h3>
+        <p class="company">Various Businesses</p>
+      </div>
+      <p class="dates">Jan 2008 &ndash; Present</p>
+    </div>
+    <ul>
+      <li>Writes copy for e-blasts, radio scripts, and websites for clients including Allegiant Airlines, Snuggle Pockets, Realmark Realtors, TrendeGoods.com, The Power Panda, Marena ComfortWear, Lux Financial Services, and more.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Co-Developer, Pocket Sitcom</h3>
+        <p class="company">Propaganda 3 &middot; Kansas City Metropolitan Area</p>
+      </div>
+      <p class="dates">Feb 2008 &ndash; Nov 2009</p>
+    </div>
+    <ul>
+      <li>Co-developed the Pocket Sitcom mobile app, surpassing <strong>85,000+ downloads</strong> and earning a feature on NBC&rsquo;s <em>Parks and Recreation</em>.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Copywriter</h3>
+        <p class="company">WholesaleMail.com &middot; Cape Coral, FL Area</p>
+      </div>
+      <p class="dates">Feb 2007 &ndash; Oct 2008</p>
+    </div>
+    <ul>
+      <li>Wrote direct mail, e-blasts, and monthly newsletters directed at automotive dealership owners and general managers.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Senior Copywriter</h3>
+        <p class="company">Moore and Scarry Advertising &middot; Cape Coral, FL Area</p>
+      </div>
+      <p class="dates">Jun 2006 &ndash; Oct 2008</p>
+    </div>
+    <ul>
+      <li>Led integrated campaigns including print, direct mail, and radio.</li>
+      <li>Directed talent and production teams for television campaigns and edited video and radio spots.</li>
+    </ul>
+  </article>
+
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Teacher</h3>
+        <p class="company">North Fort Myers Academy for the Arts &middot; Cape Coral, FL Area</p>
+      </div>
+      <p class="dates">Aug 2005 &ndash; May 2006</p>
+    </div>
+    <ul>
+      <li>Managed and instructed multiple K&ndash;8 classrooms in theater and video/media production.</li>
+      <li>Executed event planning with tight deadlines and detailed organization.</li>
+    </ul>
+  </article>
+</section>
+
+<section class="section" aria-labelledby="certs-heading">
+  <h2 id="certs-heading">Certifications &amp; AI Workflow Systems</h2>
+  <ul class="compact-list">
+    <li><strong>Colgate-Palmolive AI Big Bang</strong> &mdash; Correlation One (Sep 2026) | Credential ID: 195207995</li>
+    <li><strong>Retool AI Agents Program | AI Agents Builder</strong> &mdash; Colgate-Palmolive (Dec 2025)</li>
+    <li><strong>Marketing Academy Accelerator</strong> &mdash; Colgate-Palmolive (Sep 2025)</li>
+    <li><strong>Gemini for Google Workspace | AI Ambassador</strong> &mdash; Colgate-Palmolive (Jul 2025)</li>
+    <li><strong>2024 Total Digital Program</strong> &mdash; Colgate-Palmolive (Mar 2025)</li>
+    <li><strong>AI Champion Value Sprints Program</strong> &mdash; Correlation One (Feb 2025) | Credential ID: 132225735</li>
+  </ul>
+  <p class="sub-note">Built 8 AI-powered content and workflow applications: Product Page Optimizer, AI Copywriting Studio, Regulatory Compliance Scanner, Product Claims Validator, Content Operations Hub, Brand-Specific AI Agent, Sales Action Recommender, and Intelligent Operations Assistant.</p>
+</section>
+
+<section class="section" aria-labelledby="skills-heading">
+  <h2 id="skills-heading">Core Competencies</h2>
+  <ul class="pill-list" aria-label="Core skills">
+    <li>Brand Voice Development</li>
+    <li>Creative Strategy</li>
+    <li>Copywriting &amp; Editorial Leadership</li>
+    <li>Generative AI &amp; Prompt Crafting</li>
+    <li>Content Strategy</li>
+    <li>Integrated Marketing Campaigns (IMC)</li>
+    <li>Digital &amp; Web Content</li>
+    <li>Social Media Strategy</li>
+    <li>CRM &amp; Email Marketing</li>
+    <li>Salesforce Marketing Cloud (SFMC)</li>
+    <li>Adobe Experience Manager (AEM)</li>
+    <li>Adobe Creative Suite</li>
+    <li>Figma</li>
+    <li>SEO</li>
+    <li>Agile Team Collaboration</li>
+    <li>Regulated Healthcare &amp; Animal Health</li>
+    <li>Veterinary &amp; B2B/B2C Messaging</li>
+    <li>New Business Pitching</li>
+    <li>Retool AI Agents</li>
+    <li>NotebookLM</li>
+    <li>Obsidian</li>
+    <li>Gemini for Google Workspace</li>
+    <li>Product Page Optimization</li>
+    <li>Regulatory Compliance Scanning</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="awards-heading">
+  <h2 id="awards-heading">Awards &amp; Honors</h2>
+  <ul class="compact-list">
+    <li><strong>Ad Age &ldquo;Top 10 Viral Videos&rdquo;</strong> (Week of Mother&rsquo;s Day, May 2016) &mdash; Hill&rsquo;s Pet Nutrition social media work</li>
+    <li><strong>AMBIT Award, Consumer Integrated Marketing &amp; Most Innovative Solution</strong> (Mar 2013) &mdash; Advantage Multi&reg; / K9 Advantix&reg; II &ldquo;New Mover&rdquo; Direct Mail (KC Direct Mail/Marketing Association)</li>
+    <li><strong>NAMA Best of Show, Single Page Print Ad</strong> (Apr 2012) &mdash; Requiem Insecticide (Agraquest)</li>
+    <li><strong>Best of NAMA, Direct Mail Directed to Dealers</strong> (Dec 2010) &mdash; Osborn &amp; Barr, &ldquo;Worms United to Stop Safe-Guard&rdquo; Multi-Tiered Campaign (also 1st Place 2010 NAMA Regional &amp; Point of Purchase)</li>
+    <li><strong>1st Place Regional, Radio Single</strong> (Dec 2010) &mdash; Osborn &amp; Barr, SFP &ldquo;Boot Camp&rdquo; radio spot</li>
+    <li><strong>1st Place Regional, Trade Ad Print</strong> (Dec 2010) &mdash; Osborn &amp; Barr, Estrumate &ldquo;Burning&rdquo; Print Campaign</li>
+    <li><strong>2nd Place Regional, Direct Mail to Dealers &amp; Internal Events</strong> (Dec 2010) &mdash; Osborn &amp; Barr, SFP Christmas Card Campaign</li>
+    <li><strong>1st Place, Radio Single</strong> (Dec 2009) &mdash; Osborn &amp; Barr, Requiem Insecticide radio spot</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="education-heading">
+  <h2 id="education-heading">Education</h2>
+  <article class="role">
+    <div class="role-header">
+      <div>
+        <h3>Bachelor of Arts (B.A.), Advertising</h3>
+        <p class="company">Michigan State University &middot; East Lansing, MI</p>
+      </div>
+      <p class="dates">1999 &ndash; 2003</p>
+    </div>
+  </article>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Jon Corral &middot; Overland Park, KS</p>
+      <p>
+        <a href="mailto:jon@joncorral.com">jon@joncorral.com</a> &middot;
+        <a href="https://www.linkedin.com/in/joncorral/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
+        <a href="index.html">Portfolio Home</a>
+      </p>
     </div>
   </footer>
-
 </body>
 </html>
